@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<diff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="aiscripts-diff.xsd">
+	<add sel="/aiscript/order/params">
+		<param name="store" type="internal" text="{181114416, 2}" default="false"></param>
+	</add>
+
+	<add sel='//create_order[@id="&apos;DockAt&apos;"]'>
+		<param name="store" value="$store"/>
+	</add>
+
+	<add sel="/aiscript/attention/actions" pos="prepend">
+		<do_if value="this.assignedcontrolled.isplayerowned">
+			<set_value name="$debugchance" exact="100"/>
+			<debug_text text="'DockAndWait store=' + $store"/>
+		</do_if>
+	</add>
+</diff>
