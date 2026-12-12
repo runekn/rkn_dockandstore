@@ -8,11 +8,4 @@
 	<add sel='//create_order[@id="&apos;DockAt&apos;"]'>
 		<param name="store" value="$store"/>
 	</add>
-
-	<add sel="/aiscript/attention/actions" pos="prepend">
-		<do_if value="this.assignedcontrolled.isplayerowned">
-			<set_value name="$debugchance" exact="100"/>
-			<debug_text text="'DockAndWait store=' + $store"/>
-		</do_if>
-	</add>
 </diff>
