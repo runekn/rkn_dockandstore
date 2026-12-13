@@ -8,4 +8,10 @@
 	<add sel='//create_order[@id="&apos;DockAt&apos;"]'>
 		<param name="store" value="$store"/>
 	</add>
+
+	<add sel="/aiscript/attention/actions/set_command_action[@commandaction='commandaction.standingby']" pos="after">
+		<do_if value="$store">
+			<resume label="finish"/>
+		</do_if>
+	</add>
 </diff>
