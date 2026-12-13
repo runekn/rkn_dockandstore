@@ -2,7 +2,7 @@
 
 <diff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="aiscripts-diff.xsd">
 	<add sel="/aiscript/order/params">
-		<param name="store" type="internal" text="{1001, 11107}" default="false"></param>
+		<param name="store" type="bool" default="false" text="{1001, 11107}"></param>
 	</add>
 
 	<add sel='//create_order[@id="&apos;DockAt&apos;"]'>
